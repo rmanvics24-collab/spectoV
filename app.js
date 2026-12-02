@@ -43,6 +43,7 @@ async function start(text) {
     state.run = await api("POST", "/api/intent", { text, screen });
     drawRail();
     if (state.run.status === "ready") await execute();
+    if (state.run.intent === "compare" && state.run.status.startsWith("done")) state.selected = [];
   } catch (err) {
     alert(err.message);
   }
