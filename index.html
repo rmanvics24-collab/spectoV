@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WebIntentOS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="side">
+      <div class="brand">WebIntentOS<span>Manvi's KitchenKart</span></div>
+      <nav id="nav">
+        <button data-go="catalog">Catalogue</button>
+        <button data-go="orders">Orders</button>
+        <button data-go="payments">Payments</button>
+        <button data-go="reports">Reports</button>
+        <button data-go="trail">Action trail</button>
+      </nav>
+      <div class="who">
+        <label for="role">Signed in as</label>
+        <select id="role"></select>
+        <ul id="perms"></ul>
+      </div>
+    </aside>
+
+    <main>
+      <form id="bar" class="intent">
+        <span>&gt;</span>
+        <input id="say" placeholder="What do you need done?" autocomplete="off">
+        <button type="button" id="mic" title="Speak" aria-label="Speak">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="9" y="2" width="6" height="12" rx="3"/>
+            <path d="M5 11a7 7 0 0 0 14 0"/>
+            <line x1="12" y1="18" x2="12" y2="22"/>
+          </svg>
+        </button>
+        <button>Go</button>
+      </form>
+      <section id="screen"></section>
+    </main>
+
+    <aside id="rail" class="rail"></aside>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
